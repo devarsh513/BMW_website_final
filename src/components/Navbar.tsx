@@ -7,6 +7,7 @@ const navLinks = [
   { path: "/", label: "Home" },
   { path: "/models", label: "Models" },
   { path: "/innovation", label: "Innovation" },
+  { path: "/dealers", label: "Dealers" },
 ];
 
 const Navbar = () => {
@@ -66,7 +67,7 @@ const Navbar = () => {
         {/* CTA + Mobile toggle */}
         <div className="flex items-center gap-4">
           <Link
-            to="/models"
+            to="/test-drive"
             className="hidden rounded-none border border-foreground/20 px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-foreground transition-all duration-300 hover:border-primary hover:text-primary md:block"
           >
             Book Test Drive
@@ -105,7 +106,7 @@ const Navbar = () => {
                 </Link>
               ))}
               <Link
-                to="/models"
+                to="/test-drive"
                 className="mt-4 border border-foreground/20 px-6 py-3 text-center text-xs font-semibold uppercase tracking-[0.15em] text-foreground"
               >
                 Book Test Drive

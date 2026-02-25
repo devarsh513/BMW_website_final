@@ -34,7 +34,7 @@ const Index = () => {
               <span className="text-gradient-blue">those who drive.</span>
             </h1>
             <p className="body-large mb-10 max-w-xl text-muted-foreground">
-              Experience precision engineering, breathtaking performance, and luxury that moves you — in every sense.
+              Experience precision engineering, breathtaking performance, and luxury that moves you - in every sense.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -45,7 +45,7 @@ const Index = () => {
                 Explore Models <ArrowRight size={16} />
               </Link>
               <Link
-                to="/models"
+                to="/test-drive"
                 className="inline-flex items-center gap-3 border border-foreground/20 px-8 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-foreground transition-all duration-300 hover:border-primary hover:text-primary"
               >
                 Book Test Drive
@@ -134,7 +134,7 @@ const Index = () => {
                   Pure Driving Pleasure.
                 </h2>
                 <p className="body-large mb-8 text-muted-foreground">
-                  BMW's electric lineup delivers instantaneous torque, whisper-quiet luxury, and over 300 miles of range — without compromising the driving dynamics you love.
+                  BMW's electric lineup delivers instantaneous torque, whisper-quiet luxury, and over 300 miles of range - without compromising the driving dynamics you love.
                 </p>
                 <Link
                   to="/innovation"
@@ -193,7 +193,7 @@ const Index = () => {
                 Configure Your BMW <ArrowRight size={16} />
               </Link>
               <Link
-                to="/models"
+                to="/dealers"
                 className="inline-flex items-center gap-3 border border-foreground/20 px-8 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-foreground transition-all duration-300 hover:border-primary hover:text-primary"
               >
                 Find a Dealer

@@ -30,29 +30,29 @@ const Footer = () => {
             <h4 className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-foreground">Experience</h4>
             <div className="flex flex-col gap-2">
               <Link to="/innovation" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Innovation</Link>
-              <Link to="/models" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Test Drive</Link>
-              <Link to="/" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Configurator</Link>
+              <Link to="/test-drive" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Test Drive</Link>
+              <Link to="/models" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Configurator</Link>
             </div>
           </div>
 
           <div>
             <h4 className="mb-4 text-xs font-semibold uppercase tracking-[0.15em] text-foreground">Connect</h4>
             <div className="flex flex-col gap-2">
-              <span className="text-sm text-muted-foreground">Customer Support</span>
-              <span className="text-sm text-muted-foreground">Dealership Locator</span>
-              <span className="text-sm text-muted-foreground">BMW Financial Services</span>
+              <a href="mailto:support@bmw-redesign.example" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Customer Support</a>
+              <Link to="/dealers" className="text-sm text-muted-foreground transition-colors hover:text-foreground">Dealership Locator</Link>
+              <a href="tel:+911800000000" className="text-sm text-muted-foreground transition-colors hover:text-foreground">BMW Financial Services</a>
             </div>
           </div>
         </div>
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 md:flex-row">
           <p className="text-xs text-muted-foreground">
-            © 2026 BMW. Redesign concept — not affiliated with BMW AG.
+            © 2026 BMW. Redesign concept - not affiliated with BMW AG.
           </p>
           <div className="flex gap-6">
-            <span className="text-xs text-muted-foreground">Privacy</span>
-            <span className="text-xs text-muted-foreground">Terms</span>
-            <span className="text-xs text-muted-foreground">Cookies</span>
+            <a href="#" className="text-xs text-muted-foreground transition-colors hover:text-foreground">Privacy</a>
+            <a href="#" className="text-xs text-muted-foreground transition-colors hover:text-foreground">Terms</a>
+            <a href="#" className="text-xs text-muted-foreground transition-colors hover:text-foreground">Cookies</a>
           </div>
         </div>
       </div>

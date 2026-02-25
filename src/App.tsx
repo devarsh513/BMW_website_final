@@ -11,6 +11,8 @@ import Index from "./pages/Index";
 import Models from "./pages/Models";
 import ModelDetail from "./pages/ModelDetail";
 import Innovation from "./pages/Innovation";
+import TestDrive from "./pages/TestDrive";
+import Dealers from "./pages/Dealers";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -29,6 +31,8 @@ const App = () => (
             <Route path="/models" element={<Models />} />
             <Route path="/models/:id" element={<ModelDetail />} />
             <Route path="/innovation" element={<Innovation />} />
+            <Route path="/test-drive" element={<TestDrive />} />
+            <Route path="/dealers" element={<Dealers />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

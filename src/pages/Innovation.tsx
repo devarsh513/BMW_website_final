@@ -9,39 +9,44 @@ const innovations = [
   {
     icon: Battery,
     title: "eDrive Technology",
-    description: "Fifth-generation BMW eDrive combines a high-voltage battery, electric motor, and power electronics into a single housing — maximizing efficiency and delivering instant torque.",
+    description:
+      "Fifth-generation BMW eDrive combines a high-voltage battery, electric motor, and power electronics into a single housing for maximum efficiency and instant torque.",
   },
   {
     icon: Cpu,
     title: "iDrive 8.5",
-    description: "The latest BMW Operating System features a curved display, natural voice interaction, and over-the-air updates that keep your BMW at the cutting edge.",
+    description:
+      "The latest BMW Operating System features a curved display, natural voice interaction, and over-the-air updates that keep your BMW at the cutting edge.",
   },
   {
     icon: Shield,
     title: "Driving Assistant Professional",
-    description: "Level 2+ autonomous driving with highway assistant, active lane keeping, and automatic emergency braking — because safety and technology go hand in hand.",
+    description:
+      "Level 2+ autonomous driving with highway assistant, active lane keeping, and automatic emergency braking.",
   },
   {
     icon: Zap,
     title: "800V Architecture",
-    description: "Next-generation charging technology enables up to 350kW DC fast charging — adding 100 miles of range in under 10 minutes.",
+    description:
+      "Next-generation charging technology enables up to 350kW DC fast charging, adding 100 miles of range in under 10 minutes.",
   },
   {
     icon: Gauge,
     title: "M Performance",
-    description: "Track-bred engineering for the road. Adaptive M suspension, M Sport differential, and engine tuning that delivers raw power with precision control.",
+    description:
+      "Track-bred engineering for the road with Adaptive M suspension, M Sport differential, and engine tuning for precision control.",
   },
   {
     icon: Eye,
     title: "Augmented Reality HUD",
-    description: "A full-color head-up display projects navigation, speed, and safety alerts directly into your line of sight — keeping your eyes where they belong.",
+    description:
+      "A full-color head-up display projects navigation, speed, and safety alerts directly into your line of sight.",
   },
 ];
 
 const Innovation = () => {
   return (
     <div className="page-enter">
-      {/* Hero */}
       <section className="relative flex min-h-[80vh] items-end pb-20">
         <div className="absolute inset-0">
           <img src={bmwInnovation} alt="BMW Innovation" className="h-full w-full object-cover" />
@@ -69,17 +74,15 @@ const Innovation = () => {
         </div>
       </section>
 
-      {/* Stats */}
       <section className="section-padding border-b border-border">
         <div className="mx-auto grid max-w-5xl grid-cols-2 gap-8 md:grid-cols-4">
-          <AnimatedCounter end={15} suffix="B+" prefix="€" label="R&D Investment" />
+          <AnimatedCounter end={150} suffix=" Cr+" prefix="₹" label="R&D Investment" />
           <AnimatedCounter end={6000} suffix="+" label="Patents Filed" />
           <AnimatedCounter end={13} label="Electric Models" />
           <AnimatedCounter end={2030} label="50% Electric Target" />
         </div>
       </section>
 
-      {/* Tech Grid */}
       <section className="section-padding">
         <div className="mx-auto max-w-7xl">
           <motion.div
@@ -117,7 +120,6 @@ const Innovation = () => {
         </div>
       </section>
 
-      {/* Electric section */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img src={bmwElectric} alt="BMW Electric" className="h-full w-full object-cover opacity-30" />
@@ -141,7 +143,7 @@ const Innovation = () => {
                   Purely BMW.
                 </h2>
                 <p className="body-large mb-8 text-muted-foreground">
-                  BMW i isn't just about electric mobility — it's about redefining luxury for a sustainable future. Every detail is designed with purpose, from the sustainably sourced materials to the exhilarating performance.
+                  BMW i is not just about electric mobility. It is about redefining luxury for a sustainable future with purpose-built materials and exhilarating performance.
                 </p>
                 <Link
                   to="/models"
@@ -184,7 +186,6 @@ const Innovation = () => {
         </div>
       </section>
 
-      {/* CTA */}
       <section className="section-padding">
         <div className="mx-auto max-w-3xl text-center">
           <motion.div
@@ -192,9 +193,7 @@ const Innovation = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="heading-section mb-6 text-foreground">
-              The Future Starts Now
-            </h2>
+            <h2 className="heading-section mb-6 text-foreground">The Future Starts Now</h2>
             <p className="body-large mb-10 text-muted-foreground">
               Experience the next generation of BMW technology firsthand.
             </p>
@@ -212,3 +211,4 @@ const Innovation = () => {
 };
 
 export default Innovation;
+

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Zap } from "lucide-react";
 import type { BMWModel } from "@/data/models";
+import { convertUsdToInr, formatInr } from "@/lib/currency";
 
 interface ModelCardProps {
   model: BMWModel;
@@ -9,6 +10,8 @@ interface ModelCardProps {
 }
 
 const ModelCard = ({ model, index = 0 }: ModelCardProps) => {
+  const startingPrice = formatInr(convertUsdToInr(model.price_value));
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 40 }}
@@ -35,6 +38,9 @@ const ModelCard = ({ model, index = 0 }: ModelCardProps) => {
               <span className="text-xs font-medium text-primary">Electric</span>
             </div>
           )}
+          <div className="absolute bottom-4 right-4 rounded-full bg-background/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground shadow-sm backdrop-blur">
+            Gallery
+          </div>
         </div>
 
         {/* Content */}
@@ -56,7 +62,7 @@ const ModelCard = ({ model, index = 0 }: ModelCardProps) => {
           </div>
 
           <div className="flex items-center justify-between">
-            <p className="text-sm font-medium text-muted-foreground">From {model.price_range.split(" - ")[0]}</p>
+            <p className="text-sm font-medium text-muted-foreground">From {startingPrice}</p>
             <div className="flex items-center gap-1 text-xs font-medium text-primary opacity-0 transition-opacity duration-300 group-hover:opacity-100">
               Explore <ArrowRight size={14} />
             </div>

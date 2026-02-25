@@ -1,14 +1,18 @@
 import { useState, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { models } from "@/data/models";
+import type { BMWModel } from "@/data/models";
 import ModelCard from "@/components/ModelCard";
 
-type Category = "All" | "SUV" | "Sedan" | "Electric";
+type Category = "All" | BMWModel["category"];
 type SortBy = "name" | "price-asc" | "price-desc" | "power";
 
-const categories: Category[] = ["All", "SUV", "Sedan", "Electric"];
-
 const Models = () => {
+  const categories = useMemo(() => {
+    const unique = Array.from(new Set(models.map((m) => m.category)));
+    return ["All", ...unique] as Category[];
+  }, []);
+
   const [category, setCategory] = useState<Category>("All");
   const [sortBy, setSortBy] = useState<SortBy>("name");
 
